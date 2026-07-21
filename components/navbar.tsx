@@ -23,7 +23,7 @@ const Navbar = async () => {
   const user = session?.user ?? null;
 
   return (
-    <nav className="fixed flex h-14 w-full items-center justify-between border-b bg-white px-4 sm:h-16">
+    <nav className="fixed z-50 flex h-14 w-full items-center justify-between border-b bg-white px-4 sm:h-16">
       <div>
         <Link
           href="/"

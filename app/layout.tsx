@@ -33,7 +33,7 @@ export default async function RootLayout({
       <body className="selection:bg-primary flex min-h-screen flex-col selection:text-white">
         <Suspense
           fallback={
-            <div className="fixed flex h-14 w-full items-center justify-between border-b bg-white px-4 sm:h-16"></div>
+            <div className="fixed z-40 flex h-14 w-full items-center justify-between border-b bg-white px-4 sm:h-16"></div>
           }
         >
           <Navbar />
