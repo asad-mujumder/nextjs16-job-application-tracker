@@ -35,7 +35,7 @@ export interface IJobApplication extends Document {
 }
 
 export interface IJobApplicationExtended extends Model<IJobApplication> {
-  pdateColumnAndOrder(_updatedJobs: UpdateJobOrder[]): Promise<void>;
+  updateColumnAndOrder(_updatedJobs: UpdateJobOrder[]): Promise<void>;
 }
 
 export type IJobApplicationRet = Omit<IJobApplication, '_id' | '__v'> & {
